@@ -3,9 +3,10 @@
 Twelve screenshots fill the twelve pending slots in the deck. Each slide currently shows a
 dashed placeholder box naming its file, so nothing looks broken while they're outstanding.
 
-**How to deliver:** save each as PNG (or JPG — just rename the extension in the list below)
-into `assets/images/` using the exact filename given. Nothing else needs to change; the
-placeholder is swapped for the image when the file lands.
+**How to deliver:** save each as PNG into `assets/images/` using the exact filename given,
+then commit. Nothing else needs changing — each slot looks for its file and swaps itself out
+automatically when it finds one, so you can add them one at a time and the rest stay as
+placeholders.
 
 **Two caveats worth repeating in interviews**, both from the source doc:
 - Meta conversion counts keep rising for several days after the fact (attribution lag), so a
